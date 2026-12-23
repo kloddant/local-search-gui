@@ -1,0 +1,10 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+faiss-cpu
+sentence-transformers
+watchdog
+psutil
+pywebview
+pyinstaller
+json5
+markdown
+pyperclip

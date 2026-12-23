@@ -1,0 +1,11 @@
+.*
+!.gitignore
+build/
+dist/
+*.pyc
+*.spec
+__pycache__/
+.venv/
+venv/
+ENV/
+.env
