@@ -63,7 +63,7 @@ To distribute the application as a single `.exe` file on Windows, use **PyInstal
 2. **Build the Executable**:
    Run the following command from the project root. This bundles the Python logic and the frontend assets into a single file and suppresses the console window.
    ```bash
-   pyinstaller --noconsole --onefile --collect-all kernels --add-data "index.html;." --add-data "assets;assets" search.py
+   pyinstaller --noconsole --onefile --collect-all kernels --add-data "index.html;." --add-data "assets;assets" --add-data "readme.md;." search.py
    ```
 3. **Locate the App**:
    The resulting executable will be found in the `dist/` folder.

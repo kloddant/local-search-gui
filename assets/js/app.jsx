@@ -223,12 +223,11 @@ function App() {
 		window.pywebview.api.search_index(selectedIndex.id, query).then(function(results) {
 			assertType(results, 'array', 'search_index return');
 			setCurrentResults(results);
+			fetchHistory(selectedIndex.id); // Refresh history state after search
 			setView('results');
 		});
 	}
 
-
-	// Exposed to pywebview
 	window.updateIndexingProgress = function(msg) {
 		setProgress(msg);
 	};

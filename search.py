@@ -416,7 +416,7 @@ class Search:
 
 	def get_readme(self) -> str:
 		""" Reads the project readme.md and converts it to HTML """
-		readme_path = os.path.join(os.path.dirname(__file__), "readme.md")
+		readme_path = self.get_resource_path("readme.md")
 		
 		if not os.path.exists(readme_path):
 			return "<h1>Readme not found</h1><p>The readme.md file was not found in the project root.</p>"
